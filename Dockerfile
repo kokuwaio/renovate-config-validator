@@ -1,7 +1,7 @@
 # hadolint global ignore=DL3008 # Pin versions in apt get install.
 # hadolint global ignore=SC3010 # In POSIX sh, [[ ]] is undefined.
 
-FROM docker.io/library/debian:13.8-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0 AS base
+FROM docker.io/library/debian:13.8-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747 AS base
 SHELL ["/usr/bin/bash", "-u", "-e", "-o", "pipefail", "-c"]
 ARG DEBIAN_FRONTEND=noninteractive
 # https://github.com/nodejs/node/issues/60790
